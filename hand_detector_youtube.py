@@ -32,7 +32,7 @@ def get_youtube_stream(youtube_url):
 # ⏯️ 유튜브 영상 URL
 # =========================================
 # 원하는 유튜브 쇼츠 URL로 변경하세요.
-youtube_url = "https://youtube.com/shorts/PWGWHPTTJ80?si=gRN8B1BjVBhosU5E"
+youtube_url = "https://youtube.com/shorts/EAiiu0OUQlU?si=8Pv5aDA5C13g2qLO"
 
 print(f"📺 유튜브 스트림 URL을 가져오는 중...")
 video_stream_url = get_youtube_stream(youtube_url)
